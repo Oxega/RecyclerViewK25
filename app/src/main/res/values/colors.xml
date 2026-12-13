@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Палитра цветов для списка -->
+    <color name="palette_coral">#FFFF6F61</color>
+    <color name="palette_amber">#FFFFB74D</color>
+    <color name="palette_sunflower">#FFFFD54F</color>
+    <color name="palette_mint">#FF81C784</color>
+    <color name="palette_teal">#FF4DB6AC</color>
+    <color name="palette_sky">#FF4FC3F7</color>
+    <color name="palette_indigo">#FF7986CB</color>
+    <color name="palette_lavender">#FFBA68C8</color>
+    <color name="palette_rose">#FFF06292</color>
+    <color name="palette_slate">#FF90A4AE</color>
+
+    <integer-array name="color_palette">
+        <item>@color/palette_coral</item>
+        <item>@color/palette_amber</item>
+        <item>@color/palette_sunflower</item>
+        <item>@color/palette_mint</item>
+        <item>@color/palette_teal</item>
+        <item>@color/palette_sky</item>
+        <item>@color/palette_indigo</item>
+        <item>@color/palette_lavender</item>
+        <item>@color/palette_rose</item>
+        <item>@color/palette_slate</item>
+    </integer-array>
+</resources>
